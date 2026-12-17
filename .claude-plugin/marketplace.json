@@ -1,0 +1,15 @@
+{
+  "name": "mingclip-tools",
+  "description": "Tools for creating motion graphic videos from public web pages with MingClip.",
+  "owner": {
+    "name": "Yeomyeonggeori"
+  },
+  "plugins": [
+    {
+      "name": "mingclip",
+      "source": "./",
+      "description": "Turn a public website into a 20-second promotional MP4 via MingClip.",
+      "version": "1.0.0"
+    }
+  ]
+}

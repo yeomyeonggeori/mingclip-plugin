@@ -1,0 +1,20 @@
+{
+  "name": "mingclip",
+  "version": "1.0.0",
+  "description": "Create a 20-second promotional video from a public website, check progress, and open the finished MP4 in MingClip.",
+  "author": {
+    "name": "Yeomyeonggeori",
+    "url": "https://www.dawn.kim/ko"
+  },
+  "homepage": "https://mingclip.com/connect",
+  "repository": "https://github.com/yeomyeonggeori/mingclip-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "video",
+    "marketing",
+    "promo",
+    "shorts",
+    "mingclip"
+  ],
+  "privacyPolicyUrl": "https://mingclip.com/privacy"
+}
